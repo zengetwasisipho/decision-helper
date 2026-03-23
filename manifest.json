@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Decision Helper",
+  "version": "1.0",
+  "description": "Can't decide? Let me choose for you.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
